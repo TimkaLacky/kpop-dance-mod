@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "kpopbattle",
+  "version": "${version}",
+  "name": "Random K-Pop Dance Battle",
+  "description": "K-Pop Dance Battles with full limb animation and custom tracks!",
+  "authors": ["Timka"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.timka.kpopbattle.KpopBattleClient"
+    ]
+  },
+  "mixins": [
+    "kpopbattle.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
