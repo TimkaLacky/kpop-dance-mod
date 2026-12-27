@@ -1,1 +1,13 @@
-
+{
+  "required": true,
+  "package": "com.timka.kpopbattle.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "QuadrupedDanceMixin",
+    "BipedDanceMixin",
+    "ChickenDanceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
